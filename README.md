@@ -43,13 +43,13 @@ The dashboard contains three pages:
 ## Dashboard Screenshots
 
 ### Business Overview
-![Business Overview](images/01_Business_Overview.png)
+![Business Overview](01_Business_Overview.png)
 
 ### Sales Performance
-![Sales Performance](images/02_Sales_Performance.png)
+![Sales Performance](02_Sales_Performance.png)
 
 ### Time Series Analysis
-![Time Series Analysis](images/03_Time_Series_Analysis.png)
+![Time Series Analysis](03_Time_Series_Analysis.png)
 
 ## Project Structure
 - `notebooks/` – Python analysis notebook
